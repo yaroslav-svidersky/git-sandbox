@@ -12,9 +12,9 @@ export function sum(numbers) {
 }
 
 export function max(numbers) {
-  let best = numbers[0];
+  let largest = numbers[0];
   for (const n of numbers) {
-    if (n > best) best = n;
+    if (n > largest) largest = n;
   }
-  return best;
+  return largest;
 }
