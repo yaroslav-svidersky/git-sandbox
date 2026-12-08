@@ -1,4 +1,5 @@
 export function average(numbers) {
+  if (numbers.length === 0) throw new Error("numbers must not be empty");
   return sum(numbers) / numbers.length;
 }
 
