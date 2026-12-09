@@ -21,3 +21,13 @@ export function max(numbers) {
   }
   return largest;
 }
+
+// Returns the smallest number.
+export function min(numbers) {
+  if (numbers.length === 0) throw new Error("numbers must not be empty");
+  let smallest = numbers[0];
+  for (const n of numbers) {
+    if (n < smallest) smallest = n;
+  }
+  return smallest;
+}
