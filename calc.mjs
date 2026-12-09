@@ -12,7 +12,7 @@ export function sum(numbers) {
   return total;
 }
 
-// Returns the largest number.
+// Returns the largest number in the list.
 export function max(numbers) {
   if (numbers.length === 0) throw new Error("numbers must not be empty");
   let largest = numbers[0];
