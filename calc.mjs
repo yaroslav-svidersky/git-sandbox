@@ -4,11 +4,7 @@ export function average(numbers) {
 }
 
 export function sum(numbers) {
-  let total = 0;
-  for (const n of numbers) {
-    total += n;
-  }
-  return total;
+  return numbers.reduce((total, n) => total + n, 0);
 }
 
 export function max(numbers) {
