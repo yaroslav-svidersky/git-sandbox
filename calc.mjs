@@ -5,7 +5,11 @@ export function average(numbers) {
 
 // Adds up all numbers.
 export function sum(numbers) {
-  return numbers.reduce((total, n) => total + n, 0);
+  let total = 0;
+  for (const n of numbers) {
+    total += n;
+  }
+  return total;
 }
 
 // Returns the largest number.
