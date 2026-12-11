@@ -41,3 +41,8 @@ export function range(numbers) {
 export function product(numbers) {
   return numbers.reduce((result, n) => result * n, 1);
 }
+
+// Returns how many numbers are in the list.
+export function count(numbers) {
+  return numbers.length;
+}
