@@ -31,3 +31,8 @@ export function min(numbers) {
   }
   return smallest;
 }
+
+// Returns the difference between the largest and the smallest number.
+export function range(numbers) {
+  return max(numbers) - min(numbers);
+}
