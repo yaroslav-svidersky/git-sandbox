@@ -46,3 +46,8 @@ export function product(numbers) {
 export function count(numbers) {
   return numbers.length;
 }
+
+// Tells whether the list has no numbers.
+export function isEmpty(numbers) {
+  return numbers.length === 0;
+}
