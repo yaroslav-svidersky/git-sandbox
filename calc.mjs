@@ -3,7 +3,7 @@ export function average(numbers) {
   return sum(numbers) / numbers.length;
 }
 
-// Adds up all numbers.
+// Adds up all numbers in the list.
 export function sum(numbers) {
   let total = 0;
   for (const n of numbers) {
