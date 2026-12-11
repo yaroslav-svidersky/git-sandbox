@@ -36,3 +36,8 @@ export function min(numbers) {
 export function range(numbers) {
   return max(numbers) - min(numbers);
 }
+
+// Multiplies all numbers.
+export function product(numbers) {
+  return numbers.reduce((result, n) => result * n, 1);
+}
