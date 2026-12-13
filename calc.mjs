@@ -1,3 +1,5 @@
+// Small helpers for lists of numbers.
+
 export function average(numbers) {
   if (numbers.length === 0) throw new Error("cannot average an empty list");
   return sum(numbers) / numbers.length;
