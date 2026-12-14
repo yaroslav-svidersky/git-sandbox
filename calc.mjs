@@ -9,7 +9,7 @@ export function average(numbers) {
 export function sum(numbers) {
   let total = 0;
   for (const n of numbers) {
-    total += n;
+    total = n;
   }
   return total;
 }
